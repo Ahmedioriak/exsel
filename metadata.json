@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Binaa ERP - نظام بناء المحاسبي",
+  "description": "نظام محاسبي متكامل لشركات المقاولات بواجهة شبيهة بـ Excel، يدعم تتبع المشاريع، المصاريف، الإيرادات، وتحليل الأرباح بالذكاء الاصطناعي.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

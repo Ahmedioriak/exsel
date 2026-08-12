@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --font-cairo: "Cairo", sans-serif;
+  --font-display: "IBM Plex Sans Arabic", sans-serif;
+}
+
+:root {
+  font-family: var(--font-cairo);
+}
+
+body {
+  font-family: var(--font-cairo);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Force Western/English digits globally */
+* {
+  font-variant-numeric: tabular-nums;
+  -webkit-font-feature-settings: "tnum", "lnum", "pnum";
+  font-feature-settings: "tnum", "lnum", "pnum";
+}
+
+/* Specific helper for inputs to ensure numbers are always in en-US style */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  html, body {
+    width: 210mm;
+    height: 297mm;
+    background-color: white !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .no-print, aside, header, nav, button {
+    display: none !important;
+  }
+  .print-document { 
+    width: 210mm !important;
+    height: 297mm !important;
+    padding: 15mm !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+}
+
+/* AI Markdown Styles */
+.markdown-container h1, .markdown-container h2, .markdown-container h3 {
+  font-weight: 900;
+  margin-top: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+.markdown-container ul, .markdown-container ol {
+  padding-right: 1.25rem;
+  margin-bottom: 0.75rem;
+  list-style-type: disc;
+}
+.markdown-container li {
+  margin-bottom: 0.25rem;
+}
+.markdown-container p {
+  margin-bottom: 0.5rem;
+}
+.markdown-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.7rem;
+}
+.markdown-container th, .markdown-container td {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0.4rem;
+  text-align: right;
+}
+.markdown-container th {
+  background: rgba(255, 255, 255, 0.1);
+}

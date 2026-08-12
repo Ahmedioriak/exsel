@@ -1,0 +1,610 @@
+{
+  "projects": [
+    {
+      "contractValue": 45000,
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1NgLX96PqiscWvbQoxdBovs_LStXY2HYI",
+      "code": "PRJ-001",
+      "client": "عباس",
+      "status": "active",
+      "driveFolderId": "1NgLX96PqiscWvbQoxdBovs_LStXY2HYI",
+      "id": "1",
+      "extraWorkValue": 2500,
+      "name": "عباس - اشبيلية القديم"
+    },
+    {
+      "taxSetting": "inclusive",
+      "contractValue": 0,
+      "driveFolderUrl": "https://drive.google.com/drive/folders/12FvgsUjuZ7UGCM_GZZKP9RzqQnfhX8_N",
+      "code": "1",
+      "client": "1111",
+      "status": "active",
+      "driveFolderId": "12FvgsUjuZ7UGCM_GZZKP9RzqQnfhX8_N",
+      "id": "12hvq2zmw",
+      "name": "1"
+    },
+    {
+      "client": "اسامة",
+      "id": "2",
+      "driveFolderId": "1WBAJVn71jF08ENcfmZsONinPKtE3DWsN",
+      "status": "active",
+      "extraWorkValue": 0,
+      "name": "اسامة - اشبيلية الجديد",
+      "contractValue": 62000,
+      "code": "PRJ-002",
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1WBAJVn71jF08ENcfmZsONinPKtE3DWsN"
+    },
+    {
+      "client": "محمد الفردان",
+      "driveFolderId": "1BcIRZah8dF5X748gaKpvR6snLWmubXq0",
+      "status": "active",
+      "extraWorkValue": 1200,
+      "id": "3",
+      "name": "محمد الفردان - دمستان",
+      "contractValue": 38000,
+      "code": "PRJ-003",
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1BcIRZah8dF5X748gaKpvR6snLWmubXq0"
+    },
+    {
+      "contractValue": 55000,
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1doAzdkB3MnnDNW5q6ppHT4I97G-h7mpZ",
+      "code": "PRJ-004",
+      "driveFolderId": "1doAzdkB3MnnDNW5q6ppHT4I97G-h7mpZ",
+      "status": "active",
+      "id": "4",
+      "extraWorkValue": 4500,
+      "client": "مهيمن",
+      "name": "مهيمن - صدد"
+    },
+    {
+      "contractValue": 29000,
+      "code": "PRJ-005",
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1ekGDFhjJBen9OrlWaxdFcWfWILzJ1fDB",
+      "id": "5",
+      "driveFolderId": "1ekGDFhjJBen9OrlWaxdFcWfWILzJ1fDB",
+      "status": "active",
+      "extraWorkValue": 0,
+      "client": "ابتسام",
+      "name": "ابتسام - المنامة"
+    },
+    {
+      "contractValue": 0,
+      "taxSetting": "inclusive",
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1_IvSdVReoclOiA86gcHog6ZCVmVsm9iC",
+      "code": "111",
+      "id": "5pewquoej",
+      "driveFolderId": "1_IvSdVReoclOiA86gcHog6ZCVmVsm9iC",
+      "status": "active",
+      "client": "11",
+      "name": "11"
+    },
+    {
+      "contractValue": 41000,
+      "driveFolderUrl": "https://drive.google.com/drive/folders/17GN4sRfhmHE42QQiSF1wilAIeUj1KPmM",
+      "code": "PRJ-006",
+      "extraWorkValue": 800,
+      "id": "6",
+      "status": "active",
+      "driveFolderId": "17GN4sRfhmHE42QQiSF1wilAIeUj1KPmM",
+      "client": "حسين عباس",
+      "name": "حسين عباس - مدينة حمد"
+    },
+    {
+      "contractValue": 15000,
+      "code": "OFF-001",
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1TWKSF3LZjaPhBuxlCa4RkHzM45hoLGSj",
+      "id": "7",
+      "status": "active",
+      "driveFolderId": "1TWKSF3LZjaPhBuxlCa4RkHzM45hoLGSj",
+      "extraWorkValue": 0,
+      "client": "الإدارة",
+      "name": "المكتب"
+    },
+    {
+      "name": "البترول",
+      "client": "الإدارة",
+      "status": "active",
+      "extraWorkValue": 0,
+      "driveFolderId": "137y-CcZs8PWMcoUcM48ZAG4LjXqs8Yq2",
+      "id": "8",
+      "code": "GAS-001",
+      "driveFolderUrl": "https://drive.google.com/drive/folders/137y-CcZs8PWMcoUcM48ZAG4LjXqs8Yq2",
+      "contractValue": 20000
+    },
+    {
+      "code": "0",
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1Rhw7i5SivWtT1B1v947yKVKm1EF7yB15",
+      "taxSetting": "inclusive",
+      "contractValue": 0,
+      "name": "AI Dair. Site",
+      "client": "1",
+      "driveFolderId": "1Rhw7i5SivWtT1B1v947yKVKm1EF7yB15",
+      "status": "active",
+      "id": "rpsyipnpi"
+    }
+  ],
+  "transactions": [
+    {
+      "referenceCode": "069832",
+      "taxAmount": 2.1,
+      "date": "2026/04/09",
+      "supplier": "FUTURE POWER TRADING CO. W.L.L.",
+      "id": "4z3lrgogq",
+      "type": "out",
+      "amount": 18.9,
+      "projectId": "5pewquoej",
+      "attachment": "drive:1HP2xOAoJa7OTN6w3zUE9-U5wOlQo9Fuw",
+      "description": "Building materials including Gurmal, waterproof tape, con glue, and OPC",
+      "isBankVerified": false,
+      "category": "materials"
+    },
+    {
+      "referenceCode": "062318",
+      "date": "2026-04-11",
+      "taxAmount": 3.1,
+      "supplier": "FUTURE POWER TRADING CO. W.L.L.",
+      "id": "m9xrt0gl8",
+      "attachment": "drive:1BV3oufGUUIdWGQvPtMGJ2SfVy1axZ1XG",
+      "type": "out",
+      "amount": 31,
+      "projectId": "5pewquoej",
+      "description": "Bit Rust, Roller Cover",
+      "category": "materials",
+      "isBankVerified": false
+    },
+    {
+      "id": "salr5gtwv",
+      "supplier": "FUTURE POWER TRADING CO. W.L.L.",
+      "date": "2026/05/06",
+      "taxAmount": 1,
+      "referenceCode": "069922",
+      "category": "materials",
+      "isBankVerified": false,
+      "description": "Filler Sky, 2\" Paint Brush, Joint Tape, Spray Paint Red, Paper, Roller 9\", Poly Thin 250",
+      "attachment": "drive:1-edJG4zALQdUr4O9IdZFlpa00Ey3CjnS",
+      "projectId": "5pewquoej",
+      "type": "out",
+      "amount": 10.5
+    }
+  ],
+  "companySettings": {
+    "adminEmail": "demo@ais-app.com",
+    "phone": "+973 1700 0000",
+    "email": "info@binaa-erp-demo.com",
+    "googleDriveRootFolderName": "ERP Binaa - نظام بناء للمقاولات",
+    "companyName": "شركة البناء المتطور للمقاولات العامة",
+    "bankName": "البنك العربي التجاري",
+    "vatNumber": "300010002000301",
+    "iban": "BH00ARAB00000000000000",
+    "quickPassword": "1",
+    "adminPassword": "Password123!",
+    "crNumber": "123456-78",
+    "quickEmail": "1",
+    "geminiApiKey": "",
+    "address": "طريق 1234، مجمع 567، المنطقة الدبلوماسية، المنامة، مملكة البحرين"
+  },
+  "allowedUsers": [],
+  "notifications": [
+    {
+      "id": "ddfymciv0",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: البترول",
+      "type": "success",
+      "date": "2026-06-26T12:47:45.087Z",
+      "isRead": false
+    },
+    {
+      "id": "cwlzc1kgo",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: البترول",
+      "type": "success",
+      "date": "2026-06-26T12:47:42.957Z",
+      "isRead": false
+    },
+    {
+      "id": "aqx8idova",
+      "title": "المزامنة السحابية الذكية",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: البترول...",
+      "type": "info",
+      "date": "2026-06-26T12:47:39.042Z",
+      "isRead": false
+    },
+    {
+      "id": "06ibahqlp",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: المكتب",
+      "type": "success",
+      "date": "2026-06-26T12:47:39.042Z",
+      "isRead": false
+    },
+    {
+      "id": "o5uacpjyv",
+      "title": "المزامنة السحابية الذكية",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: البترول...",
+      "type": "info",
+      "date": "2026-06-26T12:47:37.536Z",
+      "isRead": false
+    },
+    {
+      "id": "gjwp5kjbi",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: المكتب",
+      "type": "success",
+      "date": "2026-06-26T12:47:37.536Z",
+      "isRead": false
+    },
+    {
+      "id": "ww9apojlw",
+      "title": "المزامنة السحابية الذكية",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: المكتب...",
+      "type": "info",
+      "date": "2026-06-26T12:47:32.744Z",
+      "isRead": false
+    },
+    {
+      "id": "jt0g3a018",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: حسين عباس - مدينة حمد",
+      "type": "success",
+      "date": "2026-06-26T12:47:32.744Z",
+      "isRead": false
+    },
+    {
+      "id": "hk1211pht",
+      "title": "المزامنة السحابية الذكية",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: المكتب...",
+      "type": "info",
+      "date": "2026-06-26T12:47:32.190Z",
+      "isRead": false
+    },
+    {
+      "id": "pefx9hffh",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: حسين عباس - مدينة حمد",
+      "type": "success",
+      "date": "2026-06-26T12:47:32.190Z",
+      "isRead": false
+    },
+    {
+      "id": "lzyh94xwb",
+      "title": "المزامنة السحابية الذكية",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: حسين عباس - مدينة حمد...",
+      "type": "info",
+      "date": "2026-06-26T12:47:26.944Z",
+      "isRead": false
+    },
+    {
+      "id": "uy7py1xca",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: ابتسام - المنامة",
+      "type": "success",
+      "date": "2026-06-26T12:47:26.944Z",
+      "isRead": false
+    },
+    {
+      "id": "w158jc4kf",
+      "title": "المزامنة السحابية الذكية",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: حسين عباس - مدينة حمد...",
+      "type": "info",
+      "date": "2026-06-26T12:47:26.320Z",
+      "isRead": false
+    },
+    {
+      "id": "nthltlsle",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: ابتسام - المنامة",
+      "type": "success",
+      "date": "2026-06-26T12:47:26.320Z",
+      "isRead": false
+    },
+    {
+      "id": "i8ue5k71s",
+      "title": "المزامنة السحابية الذكية",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: ابتسام - المنامة...",
+      "type": "info",
+      "date": "2026-06-26T12:47:21.093Z",
+      "isRead": false
+    },
+    {
+      "id": "sbu0i6v05",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: مهيمن - صدد",
+      "type": "success",
+      "date": "2026-06-26T12:47:21.093Z",
+      "isRead": false
+    },
+    {
+      "id": "719gppedw",
+      "title": "المزامنة السحابية الذكية",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: ابتسام - المنامة...",
+      "type": "info",
+      "date": "2026-06-26T12:47:16.085Z",
+      "isRead": false
+    },
+    {
+      "id": "x28ndhe32",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: مهيمن - صدد",
+      "type": "success",
+      "date": "2026-06-26T12:47:16.085Z",
+      "isRead": false
+    },
+    {
+      "id": "kirej0qqe",
+      "title": "المزامنة السحابية الذكية",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: مهيمن - صدد...",
+      "type": "info",
+      "date": "2026-06-26T12:47:15.650Z",
+      "isRead": false
+    },
+    {
+      "id": "y0s31e1xp",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: محمد الفردان - دمستان",
+      "type": "success",
+      "date": "2026-06-26T12:47:15.650Z",
+      "isRead": false
+    },
+    {
+      "id": "6ikj1p6ny",
+      "title": "المزامنة السحابية الذكية",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: مهيمن - صدد...",
+      "type": "info",
+      "date": "2026-06-26T12:47:10.756Z",
+      "isRead": false
+    },
+    {
+      "id": "aifwhva4w",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: محمد الفردان - دمستان",
+      "type": "success",
+      "date": "2026-06-26T12:47:10.756Z",
+      "isRead": false
+    },
+    {
+      "id": "tofy9exdh",
+      "title": "المزامنة السحابية الذكية",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: محمد الفردان - دمستان...",
+      "type": "info",
+      "date": "2026-06-26T12:47:10.274Z",
+      "isRead": false
+    },
+    {
+      "id": "c4wdvf1eo",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: اسامة - اشبيلية الجديد",
+      "type": "success",
+      "date": "2026-06-26T12:47:10.274Z",
+      "isRead": false
+    },
+    {
+      "id": "tgku1r7eg",
+      "title": "المزامنة السحابية الذكية",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: محمد الفردان - دمستان...",
+      "type": "info",
+      "date": "2026-06-26T12:47:05.428Z",
+      "isRead": false
+    },
+    {
+      "id": "hif26423z",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: اسامة - اشبيلية الجديد",
+      "type": "success",
+      "date": "2026-06-26T12:47:05.428Z",
+      "isRead": false
+    },
+    {
+      "id": "0tf8al05k",
+      "title": "المزامنة السحابية الذكية",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: اسامة - اشبيلية الجديد...",
+      "type": "info",
+      "date": "2026-06-26T12:47:04.812Z",
+      "isRead": false
+    },
+    {
+      "id": "9pam29dio",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: عباس - اشبيلية القديم",
+      "type": "success",
+      "date": "2026-06-26T12:47:04.812Z",
+      "isRead": false
+    },
+    {
+      "date": "2026-06-23T03:11:17.738Z",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: حسين عباس - مدينة حمد...",
+      "type": "info",
+      "isRead": false,
+      "id": "0m0ouoo4v",
+      "title": "المزامنة السحابية الذكية"
+    },
+    {
+      "isRead": false,
+      "type": "success",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: البترول",
+      "date": "2026-06-23T03:11:33.250Z",
+      "title": "اتصال سحابي تلقائي",
+      "id": "1wj5677lg"
+    },
+    {
+      "type": "info",
+      "isRead": false,
+      "date": "2026-06-23T03:07:26.419Z",
+      "message": "تم تعديل بيانات المشروع: المكتب",
+      "title": "تحديث مشروع",
+      "id": "1wwonps6e"
+    },
+    {
+      "title": "المزامنة السحابية",
+      "id": "30qhkgsh0",
+      "isRead": false,
+      "type": "info",
+      "message": "سيتم نقل رصيد إيصال المعاملة إلى Google Drive وحذفه من النظام محلياً خلال ثانية واحدة تلقائياً...",
+      "date": "2026-06-26T12:39:58.895Z"
+    },
+    {
+      "title": "اتصال سحابي تلقائي",
+      "id": "3hcd48wh4",
+      "type": "success",
+      "isRead": false,
+      "date": "2026-06-23T03:08:49.798Z",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: حسين عباس - مدينة حمد"
+    },
+    {
+      "type": "info",
+      "isRead": false,
+      "date": "2026-06-26T12:38:15.778Z",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: 11...",
+      "title": "المزامنة السحابية الذكية",
+      "id": "3rmgy9i0p"
+    },
+    {
+      "date": "2026-06-23T03:11:02.850Z",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: اسامة - اشبيلية الجديد",
+      "type": "success",
+      "isRead": false,
+      "id": "49dq5jzgs",
+      "title": "اتصال سحابي تلقائي"
+    },
+    {
+      "id": "4vm7dsra3",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: ابتسام - المنامة",
+      "date": "2026-06-23T03:08:45.528Z",
+      "type": "success",
+      "isRead": false
+    },
+    {
+      "id": "5fatamiwd",
+      "title": "تحديث مشروع",
+      "message": "تم تعديل بيانات المشروع: محمد الفردان - دمستان",
+      "date": "2026-06-23T03:07:06.005Z",
+      "isRead": false,
+      "type": "info"
+    },
+    {
+      "id": "60ubxenna",
+      "title": "أرشفة وإخلاء ذاكرة",
+      "date": "2026-06-26T12:40:02.105Z",
+      "message": "تم حفظ إيصال المعاملة على Google Drive بأمان وتفريغه من الذاكرة المحلية بنجاح!",
+      "type": "success",
+      "isRead": false
+    },
+    {
+      "isRead": false,
+      "type": "info",
+      "date": "2026-06-23T03:11:07.873Z",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: مهيمن - صدد...",
+      "title": "المزامنة السحابية الذكية",
+      "id": "6jjq6zmzd"
+    },
+    {
+      "id": "6k3kwqywc",
+      "title": "تحديث مشروع",
+      "message": "تم تعديل بيانات المشروع: عباس - اشبيلية القديم",
+      "date": "2026-06-23T03:06:51.336Z",
+      "isRead": false,
+      "type": "info"
+    },
+    {
+      "date": "2026-06-23T03:11:02.850Z",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: محمد الفردان - دمستان...",
+      "type": "info",
+      "isRead": false,
+      "id": "6mt2530vt",
+      "title": "المزامنة السحابية الذكية"
+    },
+    {
+      "isRead": false,
+      "type": "success",
+      "date": "2026-06-23T03:08:33.005Z",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: اسامة - اشبيلية الجديد",
+      "title": "اتصال سحابي تلقائي",
+      "id": "6qb1o5iar"
+    },
+    {
+      "type": "info",
+      "isRead": false,
+      "date": "2026-06-23T03:08:45.528Z",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: حسين عباس - مدينة حمد...",
+      "title": "المزامنة السحابية الذكية",
+      "id": "71f01s253"
+    },
+    {
+      "isRead": false,
+      "type": "info",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: المكتب...",
+      "date": "2026-06-23T03:08:49.798Z",
+      "title": "المزامنة السحابية الذكية",
+      "id": "7ikcc3n7b"
+    },
+    {
+      "type": "info",
+      "isRead": false,
+      "date": "2026-06-23T03:07:36.666Z",
+      "message": "تم تعديل بيانات المشروع: AI Dair. Site",
+      "title": "تحديث مشروع",
+      "id": "7ypv0dwxi"
+    },
+    {
+      "isRead": false,
+      "type": "info",
+      "message": "جاري إنشاء مجلد تلقائي للمشروع السحابي: 11...",
+      "date": "2026-06-26T12:38:23.859Z",
+      "title": "المزامنة السحابية الذكية",
+      "id": "93o0y78z7"
+    },
+    {
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: عباس - اشبيلية القديم",
+      "date": "2026-06-23T03:10:58.388Z",
+      "isRead": false,
+      "type": "success",
+      "id": "9xw177bz1",
+      "title": "اتصال سحابي تلقائي"
+    },
+    {
+      "id": "a6akg5ol7",
+      "title": "حذف معاملة",
+      "message": "تم حذف القيد المالي",
+      "date": "2026-06-26T12:37:56.000Z",
+      "type": "warning",
+      "isRead": false
+    },
+    {
+      "id": "angs30y10",
+      "title": "اتصال سحابي تلقائي",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: عباس - اشبيلية القديم",
+      "date": "2026-06-23T03:08:28.658Z",
+      "type": "success",
+      "isRead": false
+    },
+    {
+      "date": "2026-06-23T03:11:28.115Z",
+      "message": "تمت بنجاح تهيئة وربط مجلد Google Drive للمشروع: المكتب",
+      "isRead": false,
+      "type": "success",
+      "id": "aw60rt7i3",
+      "title": "اتصال سحابي تلقائي"
+    }
+  ],
+  "expenseBooks": [],
+  "miscExpenses": [],
+  "aiMessages": [
+    {
+      "id": "1782139029723",
+      "timestamp": "2026-06-22T14:37:09.723Z",
+      "role": "user",
+      "text": "hi"
+    },
+    {
+      "id": "1782139030096",
+      "role": "model",
+      "timestamp": "2026-06-22T14:37:10.095Z",
+      "text": "عذراً، لم تنجح معالجة الاستفسار بالذكاء الاصطناعي."
+    },
+    {
+      "id": "welcome",
+      "role": "model",
+      "timestamp": "2026-06-22T14:36:29.648Z",
+      "text": "أهلاً بك في **المساعد المالي الذكي لنظام بناء (Binaa ERP)**! 🚀\n\nأنا هنا لأكون مستشارك المحاسبي والمالي المباشر، ومساعدك في الإشراف على كافة تدفقاتك المالية للمشاريع والعمليات المحاسبية.\n\n### 🌟 مميزات وفوائد نظام بناء (Binaa ERP):\n1. **التحليل المالي بالذكاء الاصطناعي**:\n   - يمكنك كتابة أي قيد باللغة الطبيعية (مثل: *\"دفعنا لبلدية المنامة 250 دينار رسوم رخصة بناء لفيلا سار\"*) وسيقوم النظام بتصنيفها واختيار المشروع المناسب وتدوين القيد فوراً!\n   - قراءة وتحليل ذكي للفواتير والمستندات الورقية المُرفقة تلقائياً واستخراج المبالغ والضرائب والتواريخ أوتوماتيكياً.\n2. **المزامنة السحابية الذكية والشاملة مع Google Drive**:\n   - **ربط أوتوماتيكي للعملاء**: بمجرد إدخال أي عميل أو مشروع (جديد أو قديم)، ينشئ النظام فوراً وبطريقة تلقائية مجلداً سحابياً مخصصاً له في حسابك بقوقل درايف.\n   - **كشف الحساب الاوتوماتيكي اللحظي**: يتم تحديث تقرير كشف الحساب المالي للمشروع ورفعه كمستند نصي منسق لمجلد المشروع السحابي فور إضافة أي رصيد أو تعديل مالي دون الحاجة لرفرش يدوي.\n   - **الأرشفة والمسح التلقائي السريع لمرفقات الفواتير (خلال ثانية واحدة!)**: عند رفع صورة إيصال أو فاتورة، يقوم النظام بنقلها فورياً إلى قوقل درايف وحذفها الآمن من النظام والذاكرة المحلية لتخفيف الأعباء والحفاظ التام على أقصى درجات الخصوصية والسرعة الفائقة.\n\n---\n\n### 📂 أقسام وكيفية استخدام النظام:\n* **لوحة التحكم (Dashboard)**: تمنحك تحليلاً بيانياً فورياً للسيولة النقدية، والأرباح، وإحصاءات المقبوضات والمصروفات الإجمالية للشركة.\n* **المشاريع (Projects)**: لإدارة عقود المشاريع، تتبع الميزانيات، وتصفح مجلدات قوقل درايف المستقلة الموائمة لكل عميل.\n* **الدفعات والمستخلصات (Payments)**: لتسجيل ودراسة دفعات العملاء المرتبطة بنسب إنجاز والالتزام ببنود عقود التشييد والإنشاء.\n* **القيود والمعاملات (Transactions)**: لتسجيل الفواتير، الاستيراد الذكي للفواتير عبر السحب والإفلات، وإنجاز القيود اليومية الذكية.\n* **سجل المصاريف العامة (Other Expenses)**: لمتابعة رواتب الإدارة ومصاريف المكاتب والإيجارات العامة التي لا تتبع لعمل هندسي مخصص.\n* **قسم الذكاء الاصطناعي (AI Analysis)**: هذه النافذة! اطرح علي أي سؤال يتعلق بحساباتك وسوف أقوم بتحليل البيانات وإفادتك بالتحليل والتقارير المالية والتدقيق فوراً.\n\n*اضغط على أي قسم في الشريط الجانبي للبدء، أو اطرح علي أسئلتك مباشرة حول حساباتك اليوم!* 🤖"
+    }
+  ]
+}

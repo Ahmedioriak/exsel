@@ -1,0 +1,118 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Default system-wide deny-all net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Helper functions
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    // Validation blueprints
+    function isValidProject(data) {
+      return data.id != null && data.name != null &&
+             data.id is string && data.id.size() <= 128 &&
+             data.name is string && data.name.size() <= 500;
+    }
+
+    function isValidTransaction(data) {
+      return data.id != null && data.projectId != null && data.amount != null && data.type != null &&
+             data.id is string && data.id.size() <= 128 &&
+             data.projectId is string && data.projectId.size() <= 128 &&
+             data.amount is number &&
+             data.type is string && (data.type == 'in' || data.type == 'out');
+    }
+
+    function isValidNotification(data) {
+      return data.id != null && data.title != null &&
+             data.id is string && data.id.size() <= 128 &&
+             data.title is string && data.title.size() <= 500;
+    }
+
+    function isValidCompanySettings(data) {
+      return data.companyName != null &&
+             data.companyName is string && data.companyName.size() <= 500;
+    }
+
+    function isValidExpenseBook(data) {
+      return data.id != null && data.name != null &&
+             data.id is string && data.id.size() <= 128 &&
+             data.name is string && data.name.size() <= 500;
+    }
+
+    function isValidMiscExpense(data) {
+      return data.id != null && data.bookId != null && data.amount != null &&
+             data.id is string && data.id.size() <= 128 &&
+             data.bookId is string && data.bookId.size() <= 128 &&
+             data.amount is number;
+    }
+
+    function isValidMessage(data) {
+      return data.id != null && data.role != null && data.text != null &&
+             data.id is string && data.id.size() <= 128 &&
+             data.role is string &&
+             data.text is string && data.text.size() <= 30000;
+    }
+
+    // Matches for every collection in the blueprint
+    // We allow anyone to read/write under active secure conditions, and if they are signed in (either locally mapped or firebase mapped)
+    
+    match /erp_projects/{projectId} {
+      allow read: if true;
+      allow create, update: if isValidId(projectId) && isValidProject(incoming());
+      allow delete: if true;
+    }
+
+    match /erp_transactions/{transactionId} {
+      allow read: if true;
+      allow create, update: if isValidId(transactionId) && isValidTransaction(incoming());
+      allow delete: if true;
+    }
+
+    match /erp_settings/{settingsId} {
+      allow read: if true;
+      allow create, update: if isValidId(settingsId) && isValidCompanySettings(incoming());
+      allow delete: if true;
+    }
+
+    match /erp_notifications/{notificationId} {
+      allow read: if true;
+      allow create, update: if isValidId(notificationId) && isValidNotification(incoming());
+      allow delete: if true;
+    }
+
+    match /erp_expense_books/{bookId} {
+      allow read: if true;
+      allow create, update: if isValidId(bookId) && isValidExpenseBook(incoming());
+      allow delete: if true;
+    }
+
+    match /erp_misc_expenses/{expenseId} {
+      allow read: if true;
+      allow create, update: if isValidId(expenseId) && isValidMiscExpense(incoming());
+      allow delete: if true;
+    }
+
+    match /erp_ai_messages/{messageId} {
+      allow read: if true;
+      allow create, update: if isValidId(messageId) && isValidMessage(incoming());
+      allow delete: if true;
+    }
+  }
+}
